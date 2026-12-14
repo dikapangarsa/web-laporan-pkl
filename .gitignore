@@ -1,0 +1,26 @@
+# File Sensitif & Kredensial
+.env
+.env.*
+*.pem
+*.key
+secrets/
+
+# Hasil Build & Cache Deploy
+dist/
+build/
+out/
+.vercel/
+.wrangler/
+.cache/
+node_modules/
+
+# Sistem & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Log & File Sementara
+*.log
+*.tmp

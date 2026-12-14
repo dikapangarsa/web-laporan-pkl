@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects - Laporan PKL Dika</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400..800&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      document.documentElement.classList.add("has-reveal");
+      try {
+        var t = localStorage.getItem("pkl-theme");
+        if (t === "light") document.documentElement.setAttribute("data-theme", "light");
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container">
+      <nav class="navbar-pill" aria-label="Navigasi Utama">
+        <a href="index.html" class="brand">Dika<span class="brand-accent">Pangarsa</span></a>
+
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="company.html" class="nav-link">Company</a></li>
+          <li><a href="projects.html" class="nav-link active">Projects</a></li>
+          <li><a href="penutup.html" class="nav-link">Penutup</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button type="button" class="theme-toggle" id="themeToggle" aria-label="Aktifkan mode terang" aria-pressed="false">
+            <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+
+          <div class="school-pill" title="SMK TI Bali Global Denpasar">
+            <span>SMK TI</span>
+            <svg class="school-logo" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <path d="M16 2.5c-1.8 2.1-2.5 4.4-1.5 6.4.8 1.6 2.5 2.4 3 4 .4 1.3-.3 2.5-1.1 3.3 2.3-.9 3.6-3.1 3.3-5.4-.4-2.8-2.6-4.4-3.7-8.3z" fill="#ef4444"/>
+              <path d="M15.4 7.5c-3.3 1.9-5.1 5.1-4.5 8.5.4 2.4 2.1 4.2 4.3 5.2-1.4-1.4-2-3.2-1.6-5 .5-2.1 2.2-3.3 3-5.1.4-1.1.1-2.4-1.2-3.6z" fill="#0ea5e9"/>
+              <path d="M18.8 10.2c1.6 1.6 2.2 3.8 1.5 5.9-.6 1.8-2.1 3.1-3.8 3.9 2.6-.1 5-1.8 5.9-4.3.9-2.4-.1-5.1-3.6-5.5z" fill="#2563eb"/>
+              <path d="M6.5 21.8c3.2 1.2 6.3 2.6 9.5 4.7 3.2-2.1 6.3-3.5 9.5-4.7-3.2-.6-6.4.4-9.5 2.3-3.1-1.9-6.3-2.9-9.5-2.3z" fill="#eab308"/>
+              <path d="M7.5 24.4c2.8 1 5.6 2.3 8.5 4.2 2.9-1.9 5.7-3.2 8.5-4.2-2.8-.2-5.7.7-8.5 2.3-2.8-1.6-5.7-2.5-8.5-2.3z" fill="#0284c7"/>
+            </svg>
+          </div>
+
+          <button class="nav-toggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false">☰</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container projects-stack">
+      <!-- 1. Tugas yang Dikerjakan -->
+      <section class="projects-section" aria-label="Tugas yang Dikerjakan">
+        <p class="section-kicker">TUGAS YANG DI KERJAKAN</p>
+
+        <article class="project-showcase-card">
+          <div class="project-showcase-header">
+            <h1 class="project-showcase-title">Website Travel</h1>
+            <p class="project-showcase-subtitle">Tugas pertama yang diberikan.</p>
+          </div>
+
+          <!-- 1 Window Mockup Tampilan Website -->
+          <div class="mockup-single">
+            <div class="window-mockup">
+              <div class="window-bar">
+                <div class="window-dots" aria-hidden="true">
+                  <span class="dot-red"></span>
+                  <span class="dot-yellow"></span>
+                  <span class="dot-green"></span>
+                </div>
+                <div class="window-title-pill">portfolio-f5lw0ia2c-dikapangarse-4358.vercel.app</div>
+              </div>
+              <div class="window-body" data-fallback-container>
+                <img
+                  src="assets/images/project-portfolio.png"
+                  alt="Tampilan Website Portfolio Dika"
+                  class="window-image"
+                  data-fallback-img
+                  decoding="async"
+                  fetchpriority="high"
+                />
+                <div class="window-placeholder" data-fallback-box>
+                  <p class="placeholder-title">Screenshot Tampilan Website</p>
+                  <p class="placeholder-hint">Simpan gambar di <code>assets/images/project-portfolio.png</code></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Shortcut Button ke Website -->
+          <div class="project-link-row">
+            <a
+              href="https://portfolio-f5lw0ia2c-dikapangarse-4358.vercel.app/"
+              id="projectWebsiteBtn"
+              class="shortcut-btn shortcut-btn-next"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>Buka Website</span>
+              <span class="shortcut-arrow shortcut-arrow-ext" aria-hidden="true">↗</span>
+            </a>
+            <span class="shortcut-note" id="projectWebsiteNote" role="status" aria-live="polite"></span>
+          </div>
+
+          <!-- Detail Laporan Proyek: Tujuan dan Hasil -->
+          <div class="project-details-grid">
+            <div class="project-detail-box">
+              <h2 class="project-detail-label">Tujuan</h2>
+              <p class="project-detail-text">
+                Membangun tampilan Website portofolio yang rapi, modern, dan responsif sesuai daftar halaman serta section yang telah direncanakan.
+              </p>
+            </div>
+
+            <div class="project-detail-box">
+              <h2 class="project-detail-label">Hasil</h2>
+              <p class="project-detail-text">
+                Website berhasil diselesaikan sesuai target waktu yang ditentukan dan semua tombol dan fitur berfungsi dengan baik.
+              </p>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- 2. Tools yang Digunakan -->
+      <section class="projects-section projects-section-bordered" aria-label="Tools yang Digunakan">
+        <p class="section-kicker">TOOLS</p>
+
+        <div class="tools-grid">
+          <div class="tool-card">
+            <div class="tool-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <path d="M12 3L4.5 20h3.2l1.6-3.8h5.4L16.3 20h3.2L12 3zm-1.5 10.4L12 9.7l1.5 3.7h-3z" fill="url(#agGrad)"/>
+                <defs>
+                  <linearGradient id="agGrad" x1="4.5" y1="3" x2="19.5" y2="20" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#38bdf8"/>
+                    <stop offset="1" stop-color="#a855f7"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <div class="tool-info">
+              <h2 class="tool-name">Antigravity</h2>
+              <p class="tool-desc">Text Editor Kolaborasi realtime</p>
+            </div>
+          </div>
+
+          <div class="tool-card">
+            <div class="tool-icon tool-icon-chatgpt" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <path d="M22.28 9.82a5.98 5.98 0 0 0-.51-4.91 6.05 6.05 0 0 0-6.51-2.9A6.06 6.06 0 0 0 4.98 4.18a5.98 5.98 0 0 0-4 2.9 6.05 6.05 0 0 0 .74 7.1 5.98 5.98 0 0 0 .51 4.91 6.05 6.05 0 0 0 6.51 2.9A5.98 5.98 0 0 0 13.26 24a6.06 6.06 0 0 0 5.77-4.2 5.99 5.99 0 0 0 4-2.9 6.06 6.06 0 0 0-.75-7.08zm-9.02 12.6a4.47 4.47 0 0 1-2.88-1.04l.14-.08 4.78-2.76a.79.79 0 0 0 .39-.68v-6.74l2.02 1.17a.07.07 0 0 1 .04.06v5.58a4.5 4.5 0 0 1-4.49 4.49zM3.6 18.3a4.47 4.47 0 0 1-.54-3.01l.14.09 4.78 2.76a.77.77 0 0 0 .78 0l5.84-3.37v2.33a.08.08 0 0 1-.03.06l-4.83 2.79a4.5 4.5 0 0 1-6.14-1.65zM2.34 7.9a4.48 4.48 0 0 1 2.37-1.97V11.6a.77.77 0 0 0 .39.68l5.81 3.35-2.02 1.17a.08.08 0 0 1-.07 0l-4.83-2.79A4.5 4.5 0 0 1 2.34 7.9zm16.6 3.85L13.1 8.36l2.02-1.16a.08.08 0 0 1 .07 0l4.83 2.79a4.49 4.49 0 0 1-.68 8.1v-5.68a.79.79 0 0 0-.4-.66zm2.01-3.02l-.14-.09-4.77-2.78a.78.78 0 0 0-.79 0L9.41 9.23V6.9a.07.07 0 0 1 .03-.06l4.83-2.79a4.5 4.5 0 0 1 6.68 4.66zM8.3 12.86l-2.02-1.16a.08.08 0 0 1-.04-.06V6.06a4.5 4.5 0 0 1 7.38-3.45l-.14.08L8.7 5.45a.79.79 0 0 0-.4.68zm1.1-2.37l2.6-1.5 2.6 1.5v3l-2.6 1.5-2.6-1.5z" fill="#ffffff"/>
+              </svg>
+            </div>
+            <div class="tool-info">
+              <h2 class="tool-name">ChatGPT</h2>
+              <p class="tool-desc">AI Asisten / Helper</p>
+            </div>
+          </div>
+
+          <div class="tool-card">
+            <div class="tool-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-1.04-.01-1.89-2.78.62-3.37-1.21-3.37-1.21-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.35 1.12 2.92.85.09-.66.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.04 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.35 9.35 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.71 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.26 10.26 0 0 0 22 12.26C22 6.58 17.52 2 12 2z"/>
+              </svg>
+            </div>
+            <div class="tool-info">
+              <h2 class="tool-name">GitHub</h2>
+              <p class="tool-desc">Version Control &amp; Repository</p>
+            </div>
+          </div>
+
+          <div class="tool-card">
+            <div class="tool-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <path d="M17.5 2.2L9.4 9.7 4.7 6.1 2.5 7.2v9.6l2.2 1.1 4.7-3.6 8.1 7.5L21.5 19.9V4.1L17.5 2.2zm0 4.6v10.4L12.1 12l5.4-5.2z" fill="#22a6f2"/>
+                <path d="M17.5 2.2L9.4 9.7l2.7 2.3 5.4-5.2V2.2z" fill="#007acc"/>
+                <path d="M17.5 21.8l-8.1-7.5 2.7-2.3 5.4 5.2v4.6z" fill="#0065a9"/>
+              </svg>
+            </div>
+            <div class="tool-info">
+              <h2 class="tool-name">VS Code</h2>
+              <p class="tool-desc">Code Editor</p>
+            </div>
+          </div>
+
+          <div class="tool-card">
+            <div class="tool-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 3L22 20.5H2L12 3z"/>
+              </svg>
+            </div>
+            <div class="tool-info">
+              <h2 class="tool-name">Vercel</h2>
+              <p class="tool-desc">Hosting &amp; Deployment</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Timeline Kegiatan (Juli - Desember 2026) -->
+      <section class="projects-section projects-section-bordered" aria-label="Timeline Kegiatan PKL">
+        <div class="section-header">
+          <h2 class="section-title">Timeline kegiatan</h2>
+          <p class="section-subtitle">Ringkasan kegiatan per bulan (Juli – Desember 2026).</p>
+        </div>
+
+        <div class="timeline-card">
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <span class="timeline-month">Juli 2026</span>
+              <h3 class="timeline-heading">Orientasi &amp; pengenalan lingkungan kerja</h3>
+              <p class="timeline-desc">Mengenal divisi, aturan kerja, dan website perusahaan.</p>
+            </li>
+
+            <li class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <span class="timeline-month">Agustus 2026</span>
+              <h3 class="timeline-heading">Melayani Customer</h3>
+              <p class="timeline-desc">Melayani customer, membantu para customer yang kesulitan membuat akun JPT baru, dan membantu customer mencari barang yang diperlukan.</p>
+            </li>
+
+            <li class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <span class="timeline-month">September 2026</span>
+              <h3 class="timeline-heading">Generate gambar barang perusahaan</h3>
+              <p class="timeline-desc">Mengerjakan tugas generate gambar yang diberikan oleh atasan untuk melengkapi gambar barang pada website perusahaan.</p>
+            </li>
+
+            <li class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <span class="timeline-month">Oktober 2026</span>
+              <h3 class="timeline-heading">Melayani Customer</h3>
+              <p class="timeline-desc">Melayani customer, membantu para customer yang kesulitan membuat akun JPT baru, membantu customer mencari barang yang diperlukan, serta membantu sales untuk mencari barang untuk stock opname.</p>
+            </li>
+
+            <li class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <span class="timeline-month">November 2026</span>
+              <h3 class="timeline-heading">Melayani customer dan mengerjakan tugas proyek besar</h3>
+              <p class="timeline-desc">Melayani customer, membantu para customer yang kesulitan membuat akun JPT baru, dan mengerjakan tugas proyek besar yang diberikan oleh atasan yaitu membuat website portfolio pribadi.</p>
+            </li>
+
+            <li class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <span class="timeline-month">Desember 2026</span>
+              <h3 class="timeline-heading">Penyelesaian &amp; presentasi hasil</h3>
+              <p class="timeline-desc">Testing akhir, penyusunan laporan PKL, dan presentasi kepada pembimbing.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Shortcut Navigasi Bawah -->
+      <nav class="page-shortcuts" aria-label="Shortcut Navigasi Halaman">
+        <a href="index.html" class="shortcut-btn shortcut-btn-home">
+          <span class="shortcut-arrow shortcut-arrow-left" aria-hidden="true">←</span>
+          <span>Kembali ke Home</span>
+        </a>
+        <a href="penutup.html" class="shortcut-btn shortcut-btn-next">
+          <span>Lanjut ke Penutup</span>
+          <span class="shortcut-arrow shortcut-arrow-right" aria-hidden="true">→</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Dika · Laporan PKL</span>
+      <span>Dibuat dengan HTML, CSS &amp; JS · Source di GitHub</span>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
