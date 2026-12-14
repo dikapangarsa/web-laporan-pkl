@@ -378,7 +378,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Tangani tombol placeholder jika link belum diisi (halaman Penutup & Projects)
+  // Tangani tombol placeholder jika link belum diisi (halaman Projects)
   const attachPlaceholderLinkHandler = (btnId, noteId, message) => {
     const btn = document.getElementById(btnId);
     const note = document.getElementById(noteId);
@@ -395,11 +395,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   };
 
-  attachPlaceholderLinkHandler(
-    "reportShortcutBtn",
-    "reportShortcutNote",
-    'Link laporan belum ditambahkan — ganti href="#" di penutup.html.'
-  );
   attachPlaceholderLinkHandler(
     "projectWebsiteBtn",
     "projectWebsiteNote",

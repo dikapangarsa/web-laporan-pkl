@@ -1474,6 +1474,7 @@ main.is-leaving {
 
 .page-shortcuts-closing {
   margin-top: 0.5rem;
+  justify-content: center;
 }
 
 .shortcut-btn {
